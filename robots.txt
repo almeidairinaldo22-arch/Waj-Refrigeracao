@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://waj-refrigeracao.pages.dev/sitemap.xml
