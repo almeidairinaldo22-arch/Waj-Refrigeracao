@@ -405,6 +405,13 @@
       .crumb span { color: var(--hero-soft); }
       .svc-body { padding-top: 1.4rem; }
       .city-link { margin-top: 1.1rem; font-weight: 700; }
+
+      .videos-grid { display: grid; gap: 1.25rem; }
+      @media (min-width: 40rem) { .videos-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 56rem) { .videos-grid { grid-template-columns: repeat(3, 1fr); } }
+      .video-card { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 1.1rem; overflow: hidden; box-shadow: var(--shadow); }
+      .video-card video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; background: #000; }
+      .video-card figcaption { padding: 0.85rem 1.1rem; font-weight: 700; }
     </style>
   </head>
   <body>
@@ -536,6 +543,29 @@
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg> Parte de cima gelando e a de baixo, não</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg> Cheiro forte mesmo depois da limpeza</li>
           </ul>
+        </div>
+      </section>
+
+      <!-- VÍDEOS REAIS DE SERVIÇOS — estrutura pronta, aguardando os vídeos reais da WAJ.
+           Para publicar: remover o atributo hidden da section abaixo e adicionar um
+           <figure class="video-card"> por vídeo dentro de .videos-grid, assim:
+           <figure class="video-card">
+             <video controls preload="none" playsinline poster="POSTER.jpg">
+               <source src="VIDEO.mp4" type="video/mp4" />
+             </video>
+             <figcaption>Conserto de geladeira</figcaption>
+           </figure>
+           Legenda pelo serviço ("Conserto de geladeira", "Conserto de máquina de lavar");
+           nunca afirmar que o serviço do vídeo foi nesta cidade sem confirmação. -->
+      <section class="block" aria-labelledby="videos-maracanau" hidden>
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="kicker">Serviço real, sem edição</p>
+            <h2 id="videos-maracanau">Vídeos reais de serviços</h2>
+            <p>Vídeos curtos e sem edição de consertos reais feitos pela WAJ — para você ver de perto como é o atendimento em domicílio.</p>
+          </div>
+          <div class="videos-grid">
+          </div>
         </div>
       </section>
 

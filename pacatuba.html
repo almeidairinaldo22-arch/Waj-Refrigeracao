@@ -405,6 +405,13 @@
       .crumb span { color: var(--hero-soft); }
       .svc-body { padding-top: 1.4rem; }
       .city-link { margin-top: 1.1rem; font-weight: 700; }
+
+      .videos-grid { display: grid; gap: 1.25rem; }
+      @media (min-width: 40rem) { .videos-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 56rem) { .videos-grid { grid-template-columns: repeat(3, 1fr); } }
+      .video-card { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 1.1rem; overflow: hidden; box-shadow: var(--shadow); }
+      .video-card video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; background: #000; }
+      .video-card figcaption { padding: 0.85rem 1.1rem; font-weight: 700; }
     </style>
   </head>
   <body>
@@ -535,6 +542,29 @@
               <h3>O técnico conserta na sua casa</h3>
               <p>Diagnóstico e reparo em domicílio, em Pacatuba, sem transportar o aparelho e sem espera de dias por uma visita técnica.</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VÍDEOS REAIS DE SERVIÇOS — estrutura pronta, aguardando os vídeos reais da WAJ.
+           Para publicar: remover o atributo hidden da section abaixo e adicionar um
+           <figure class="video-card"> por vídeo dentro de .videos-grid, assim:
+           <figure class="video-card">
+             <video controls preload="none" playsinline poster="POSTER.jpg">
+               <source src="VIDEO.mp4" type="video/mp4" />
+             </video>
+             <figcaption>Conserto de geladeira</figcaption>
+           </figure>
+           Legenda pelo serviço ("Conserto de geladeira", "Conserto de máquina de lavar");
+           nunca afirmar que o serviço do vídeo foi nesta cidade sem confirmação. -->
+      <section class="block" aria-labelledby="videos-pacatuba" hidden>
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="kicker">Serviço real, sem edição</p>
+            <h2 id="videos-pacatuba">Vídeos reais de serviços</h2>
+            <p>Vídeos curtos e sem edição de consertos reais feitos pela WAJ — para você ver de perto como é o atendimento em domicílio.</p>
+          </div>
+          <div class="videos-grid">
           </div>
         </div>
       </section>
